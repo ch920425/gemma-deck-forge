@@ -9,3 +9,4 @@ data/*.jsonl
 data/*.tmp
 supabase/.temp/
 .omx/
+.DS_Store
